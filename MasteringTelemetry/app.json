@@ -1,0 +1,33 @@
+{
+  "id": "bd8c5f22-c438-45f6-a43b-0b0ca4c44d8a",
+  "name": "Mastering Telemetry",
+  "publisher": "NA Summit",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "27.0.0.0",
+  "idRanges": [
+    {
+      "from": 70100,
+      "to": 70149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "16.0",
+  "features": [
+    "NoImplicitWith"
+  ],
+  "applicationInsightsConnectionString": "InstrumentationKey=11b781b6-4be0-47ea-bcbd-1983fef5a21c;IngestionEndpoint=https://westeurope-5.in.applicationinsights.azure.com/;LiveEndpoint=https://westeurope.livediagnostics.monitor.azure.com/;ApplicationId=06555744-0f3f-4da5-86c8-bd1d9a4df899"
+}
